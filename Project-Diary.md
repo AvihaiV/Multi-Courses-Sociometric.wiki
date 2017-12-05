@@ -12,5 +12,5 @@
 
 ### [Meeting #6](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDI0NWM5bmUwYnA3dTlwcHBxdGd1cjdobmogcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&tmsrc=q65tr7608d8gn5jgukkuvjq9d8%40group.calendar.google.com).
 
-### [Meeting #6](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGVwMG9vc2gwZ2JrODZldjdna2NmaXZmcTYgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&tmsrc=q65tr7608d8gn5jgukkuvjq9d8%40group.calendar.google.com).
+### [Meeting #7](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGVwMG9vc2gwZ2JrODZldjdna2NmaXZmcTYgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&tmsrc=q65tr7608d8gn5jgukkuvjq9d8%40group.calendar.google.com).
 

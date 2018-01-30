@@ -1,1 +1,3 @@
-Welcome to the Multi-Courses-Sociometric wiki!
+- This repository represents our final project as seniors in the B.Sc in Software Engineering program at Jerusalem College of Engineering at the year of 2017-2018.
+- This repository will include all the documents, code, guides and photos that are relevant for the final product
+- In this Project we are using the Neo4j Data base and Webstorm Application to create the HTML, CSS and JS files.

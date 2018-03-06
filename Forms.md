@@ -1,7 +1,7 @@
-Following this page is our First Proposal Form.
+Following this page is our project Forms.
 
 
-We will update it as we continue with our project.
+We will update this page as we progress throughout our project.
 
 
 ## Proposal Form: 

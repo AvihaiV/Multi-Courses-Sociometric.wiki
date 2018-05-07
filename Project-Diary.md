@@ -27,3 +27,9 @@
 ### [Meeting #13](https://calendar.google.com/calendar/event?eid=NnRsOGJjZnBubDFqamlsODNjazBrMGIzNHYgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
 
 ### [Meeting #14](https://calendar.google.com/calendar/event?eid=MGI3ZGwwdm8ybGhyb21iMjNuYWw1MW0ydmMgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
+
+### [Meeting #15](https://calendar.google.com/calendar/event?eid=NWFvcWxqNzA2azk3cG1ocmRwOTJkdGoyZWsgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
+
+### [Meeting #16](https://calendar.google.com/calendar/event?eid=N3VqNWVxZjNtMWxuZzhybTNjdXVwcXNscGUgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
+
+### [Meeting #17](https://calendar.google.com/calendar/event?eid=N3VlcjM1NXJjc2VwYTJ2M2xia2ZqOWthOGYgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).

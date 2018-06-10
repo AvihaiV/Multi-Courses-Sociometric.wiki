@@ -1,5 +1,7 @@
 # In this page we will include all of our project meeting and working time
 
+## *In order to see the Diary log please open the link in incognito mode, or press the link twice in order to see it*
+
 ### [Meeting #1](https://calendar.google.com/calendar/event?eid=NDlyN3NoYTlkcTV2cWswZjkyMmgzM2xzZWkgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
 
 ### [Meeting #2](https://calendar.google.com/calendar/event?eid=N3I2N2JubXZyOGkzOWkwdGRwdXNkbjBkcXQgcTY1dHI3NjA4ZDhnbjVqZ3Vra3V2anE5ZDhAZw&ctz=Asia/Jerusalem).
